@@ -1,91 +1,67 @@
 # Samuel de Araújo
 
-**Software Engineering · Distributed Systems · Scientific Computing**
+**Desenvolvimento de Software | React · Next.js · TypeScript | APIs e Qualidade**
 
-Estudante de **Ciência da Computação** e desenvolvedor de software focado em construir sistemas com arquitetura explícita, rastreabilidade, testes e limites operacionais claros.
+Estudante de **Ciência da Computação na Estácio (UNESA)**, em Salvador (BA), e **estagiário de Suporte Técnico na In9Mídia**. Desenvolvo aplicações web, integrações e ferramentas de automação, com atenção a **interfaces utilizáveis, documentação, testes e solução de problemas reais**.
 
-Meu portfólio combina **backend e produtos empresariais**, **sistemas distribuídos/event-driven**, **Android**, **engenharia de dados**, **computação científica** e **linguagens/compiladores**.
+Tenho interesse em oportunidades de **desenvolvimento front-end, full stack e engenharia de software**, em nível de estágio ou júnior.
 
-📍 Salvador, Bahia  
-🎓 Ciência da Computação - Estácio  
-💼 Suporte técnico, investigação de falhas e desenvolvimento de software
+## Competências em destaque
 
----
+| Área | Tecnologias e práticas |
+| --- | --- |
+| **Front-end** | React, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Vite |
+| **Interfaces e dados** | Componentização, interfaces responsivas, React Router, consumo de APIs REST, estados de carregamento/erro e gerenciamento de dados assíncronos |
+| **Back-end** | Node.js, Express, Python, APIs REST, OAuth 2.0 |
+| **Dados** | SQL, PostgreSQL, SQLite, Supabase |
+| **Testes e colaboração** | Vitest, React Testing Library, Supertest, testes de integração, Git, GitHub e GitHub Actions |
+| **Processos** | Documentação técnica, investigação de incidentes, comunicação entre usuários e equipe, noções de Scrum e Kanban |
 
-## O que eu construo
+## Projetos públicos para conhecer meu trabalho
 
-### Sistemas e produtos
+### [CliniAgenda — agendamento e gestão de consultas](https://github.com/SamDevlab/CliniAgenda---teste)
+**React · TypeScript · Vite · Tailwind CSS · Node.js · Express · SQLite**
 
-- **Lumenza CRM** *(privado)* - CRM B2B multi-tenant com **Java 25, Spring Boot 4, Angular 22 e PostgreSQL 17**; autorização por tenant, concorrência otimista, analytics derivados do banco, webhooks com transactional outbox, auditoria e E2E em navegador real.
-- **SignaForge** *(privado)* - plataforma de incident response e alert orchestration com **C# / .NET 10, ASP.NET Core, Next.js, PostgreSQL, Valkey e RabbitMQ**; ingestão assíncrona, deduplicação, idempotência, DLQ, SignalR e políticas de escalonamento.
-- **Show** *(privado)* - plataforma de digital signage com **React/TypeScript, Supabase e Android Kotlin/Jetpack Compose/Media3**; player offline-first, revisions imutáveis, SHA-256, last-known-good, reprodução contínua e gateway de streaming.
-- **Inteligência de Licitações - Bahia** *(privado)* - apoio à decisão com coleta, evidência, riscos, tarefas, estimativas e fronteiras explícitas de autoridade humana.
-- **Radar de Importação Brasil** *(privado)* - descoberta multi-fonte, snapshots, sourcing, compliance, logística, recálculo seletivo e decisão econômica conservadora diante de dados incompletos.
+Aplicação full stack com seleção de horários, agendamentos, validações, filtros e painel administrativo. O projeto inclui testes automatizados, tratamento de erros e conflitos de agendamento. É um **MVP de demonstração**; a tela administrativa não possui autenticação e não deve ser usada em produção sem as proteções necessárias.
 
-### Ciência, dados e visualização
+### [In9Project — integração Google Drive → RSS](https://github.com/SamDevlab/in9project)
+**React · TypeScript · Node.js · Express · Google APIs · Vitest**
 
-- **[Human Space Atlas](https://github.com/SamDevlab/human-space-atlas)** - atlas 3D com **CesiumJS**, catálogo orbital, propagação **SGP4**, Web Workers e dados de CelesTrak, NASA, NOAA e JPL.
-- **[Molecule Generation & Virtual Screening Suite](https://github.com/SamDevlab/molecule-generation-suite)** - química computacional e ML com **RDKit, XGBoost, fingerprints moleculares e AutoDock Vina**.
-- **[Transparência Municipal](https://github.com/SamDevlab/transparencia)** - framework reproduzível de dados públicos com proveniência, snapshots, evidência bruta, normalização e comparação conservadora.
-- **[Fraud Detection with XGBoost](https://github.com/SamDevlab/fraud-detection-xgboost)** - estudo de detecção de fraude com avaliação orientada a Precision-Recall e tratamento correto de desbalanceamento.
+Aplicação com interface web, autenticação OAuth 2.0, seleção de pastas no Google Drive, processamento de arquivos e geração de feeds RSS/XML para mídia digital. Possui testes de frontend e backend. É um **MVP funcional**, com limitações documentadas para uso em produção.
 
-### Linguagens e sistemas
+### [Currículo Web — interface responsiva e impressão](https://github.com/SamDevlab/portfolio-resume)
+**HTML · CSS · JavaScript**
 
-- **S3** *(privado)* - linguagem experimental de sistemas baseada em ternário balanceado, com frontend de compilador, análise semântica, IR tipada, SSA/CFG, verifier, otimizações, assembly própria, emulador e backend Linux x86-64.
-- **[S3-Benchmarks](https://github.com/SamDevlab/S3-Benchmarks)** - harness público de correção e benchmarking do ecossistema S3, com equivalência observável antes da comparação de desempenho.
+Página de currículo com tema claro/escuro, persistência da preferência visual e estilos específicos para impressão em PDF.
 
----
+### [Human Space Atlas — visualização interativa](https://github.com/SamDevlab/human-space-atlas)
+**Visualização 3D · CesiumJS · Web Workers · dados científicos**
 
-## Stack atual
+Exploração visual de dados e objetos orbitais, com foco em desempenho de interface e integração de fontes externas.
 
-| Área | Tecnologias |
-|---|---|
-| **Backend** | Java 25, Spring Boot, C# / .NET 10, ASP.NET Core, Python, Node.js |
-| **Frontend** | Angular 22, React, Next.js, TypeScript, Vite |
-| **Mobile** | Kotlin, Android, Jetpack Compose, Media3 |
-| **Dados** | PostgreSQL, SQLite, Supabase, Pandas, NumPy |
-| **Mensageria / distribuídos** | RabbitMQ, transactional outbox/inbox, Valkey/Redis, workers concorrentes, idempotência |
-| **ML / científico** | XGBoost, Scikit-learn, RDKit, AutoDock Vina, SGP4, CesiumJS |
-| **Qualidade** | GitHub Actions, Testcontainers, Playwright, Vitest, pytest, E2E, testes de integração e differential testing |
-| **Infra / operação** | Docker, Docker Compose, Linux, observabilidade, Prometheus/OpenAPI onde aplicável |
+## Outros projetos de engenharia
 
----
+Também trabalho em áreas além do desenvolvimento web:
 
-## Como eu projeto software
+- **[S3-Benchmarks](https://github.com/SamDevlab/S3-Benchmarks)** — testes de correção e benchmarks reproduzíveis para o projeto experimental de linguagem S3 (compilador principal privado).
+- **[Transparência Municipal](https://github.com/SamDevlab/transparencia)** — coleta, normalização e rastreabilidade de dados públicos.
+- **[Molecule Generation Suite](https://github.com/SamDevlab/molecule-generation-suite)** — exploração de química computacional e machine learning.
 
-Tenho preferência por sistemas em que seja possível tornar explícitos:
+Desenvolvo ainda aplicações privadas com **Next.js, React, TypeScript, serviços e bancos de dados**. Os repositórios privados não são apresentados como código público demonstrável.
 
-- **fonte de verdade** e proveniência dos dados;
-- **invariantes**, limites de autoridade e estados válidos;
-- **isolamento entre tenants** e fronteiras de segurança;
-- **idempotência**, concorrência e recuperação de falhas;
-- **contratos versionados** entre componentes;
-- **testes reproduzíveis** e CI como parte da arquitetura;
-- diferença entre **fato, inferência e estimativa**;
-- documentação suficiente para outra pessoa conseguir executar e auditar o sistema.
+## Experiência profissional
 
----
+**In9Mídia — Estagiário de Suporte Técnico | jun/2026 – atual**
 
-## Engenharia na prática
+- Investigação e reprodução de problemas em sistemas utilizados por usuários.
+- Registro de evidências, documentação de ocorrências e acompanhamento de correções.
+- Validação de interfaces, integrações e fluxos após ajustes.
+- Comunicação de problemas técnicos entre usuários e equipe de desenvolvimento.
 
-Exemplos de padrões usados nos projetos atuais:
+## Formação e contato
 
-```text
-PostgreSQL como fonte autoritativa
-        ↓
-transações / invariantes / versionamento
-        ↓
-outbox + filas + workers idempotentes
-        ↓
-APIs e clientes web/mobile
-        ↓
-CI → integração → E2E → evidência reproduzível
-```
+- **Bacharelado em Ciência da Computação — UNESA / Estácio** (em andamento; conclusão prevista para 2029).
+- **Localização:** Salvador, Bahia, Brasil.
+- **Contato profissional:** [samusilvadev@gmail.com](mailto:samusilvadev@gmail.com).
 
-Nem todo projeto usa todos esses componentes; a arquitetura é escolhida de acordo com o problema, e não para maximizar a quantidade de tecnologias.
-
----
-
-## Contato
-
-**E-mail:** [samusilvadev@gmail.com](mailto:samusilvadev@gmail.com)
+> Para avaliar meu código, sugiro começar por **CliniAgenda** e **In9Project**. Ambos têm instruções de execução e testes nos respectivos READMEs.
