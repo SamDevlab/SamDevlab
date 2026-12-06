@@ -34,46 +34,28 @@ Também trabalho com testes automatizados, otimização de desempenho, seguranç
 | **Arquitetura** | SaaS, sistemas multi-tenant, serviços isolados, autenticação, integrações |
 | **Pesquisa e desenvolvimento** | Compiladores, segurança de software, TLS, Envoy Proxy, blockchain, Solana e DeFi |
 
-## Projetos em destaque — código público
+## Projetos em destaque
 
-### [eChat — plataforma B2B de atendimento e CRM](https://github.com/SamDevlab/eChat)
-**TypeScript · Node.js · PostgreSQL · APIs REST · Vitest**
+### [Tec Escola — plataforma de gestão educacional](https://tecescola.grupotec.dev.br)
+**React · TypeScript · PostgreSQL · Supabase · Cloudflare Workers**
 
-Fundação de uma plataforma omnichannel com workspaces, organizações, controle de acesso por perfil, pipeline de CRM e persistência em PostgreSQL. Inclui adapters para Chatwoot e WhatsApp Cloud API, webhooks, criptografia de credenciais de integração e testes de banco. Integrações externas exigem configuração e validação próprias.
+Plataforma educacional multi-instituição que integra gestão acadêmica, ambientes de aprendizagem, atividades, avaliações, cursos e dashboards por perfil de acesso. Atuo no desenvolvimento full stack, evolução das funcionalidades, manutenção da infraestrutura e publicação de atualizações.
 
-### [Openbrowser — navegador desktop open source](https://github.com/SamDevlab/Openbrowser)
-**C++ · Chromium Embedded Framework (CEF) · CI/CD · Windows**
+[Conhecer plataforma](https://tecescola.grupotec.dev.br) · Código privado
 
-Navegador experimental com arquitetura nativa, gerenciamento de abas e sessões, workspaces, personalização e separação entre o motor Chromium e as políticas do navegador. Possui [release pública para Windows x64](https://github.com/SamDevlab/Openbrowser/releases/tag/v0.3.0), empacotamento e smoke tests automatizados. Atualmente em pré-alpha, sem garantia de segurança para navegação sensível.
+### [Sentinel Treasury — plataforma DeFi](https://sentinel.samudev.com.br)
+**TypeScript · APIs · Blockchain · DeFi · Linux**
 
-### [S3-Benchmarks — engenharia de compiladores e desempenho](https://github.com/SamDevlab/S3-Benchmarks)
-**Python · C · S3 · Testes diferenciais · Benchmarking**
+Projeto de tecnologia financeira voltado à gestão de ativos digitais, acompanhamento de portfólio e análise de riscos no ecossistema de finanças descentralizadas. Em desenvolvimento, com ambiente piloto e interface em evolução; ainda não destinado a operações financeiras reais.
 
-Infraestrutura pública de validação para a linguagem experimental S3. Compara workloads com implementações de referência fixadas, verifica equivalência observável antes de medir desempenho e preserva a metodologia para reprodução independente. O compilador principal permanece privado.
+[Conhecer projeto](https://sentinel.samudev.com.br) · Código privado
 
-### [Research OS — infraestrutura de pesquisa computacional](https://github.com/SamDevlab/molecule-generation-suite)
-**Python · Machine Learning · Simulações · Proveniência de dados**
+### [Human Space Atlas — inteligência orbital e visualização espacial](https://human-space-atlas.vercel.app)
+**React · TypeScript · CesiumJS · SGP4 · Web Workers**
 
-Sistema de execução científica reproduzível com contratos de evidência, rastreabilidade, manifests, registros auditáveis e mecanismos fail-closed. Separa cálculos determinísticos, simulações, previsões de ML e observações experimentais, sem atribuir validação científica indevida a resultados computacionais.
+Atlas espacial interativo em 3D que combina catálogos orbitais, propagação de órbitas, renderização em escala e dados científicos de fontes como CelesTrak, NASA, NOAA e JPL Horizons.
 
-### [Human Space Atlas — plataforma de inteligência orbital](https://github.com/SamDevlab/human-space-atlas)
-**React · TypeScript · CesiumJS · SGP4 · Web Workers · Vitest · Playwright**
-
-Atlas espacial 3D com catálogo orbital, propagação SGP4 em Web Workers, buffers transferíveis, renderização em escala e integração com CelesTrak, NASA, NOAA e JPL Horizons. Distingue posições calculadas de observações reais. [Acessar aplicação](https://human-space-atlas.vercel.app).
-
-### [EduManager Pro — gestão acadêmica multi-instituição](https://github.com/SamDevlab/base)
-**React · TypeScript · Supabase · PostgreSQL · Edge Functions**
-
-Sistema de gestão acadêmica com autenticação, contexto institucional, papéis de acesso, matrículas, turmas e dashboards. Inclui documentação de auditoria de banco, reconciliação de migrations e preparação para homologação. Ainda requer validação de produção.
-
-### [Transparência Municipal — engenharia de dados públicos](https://github.com/SamDevlab/transparencia)
-**Python · SQLite · ETL · Proveniência · Dados abertos**
-
-Framework replicável de coleta, preservação e normalização de receitas, despesas, licitações e outros dados públicos. Utiliza evidências brutas, hashes, snapshots e rastreabilidade até a fonte oficial, com uma arquitetura separada por município. [Acessar aplicação](https://transparencia-red.vercel.app).
-
-## Produtos e sistemas privados
-
-Também desenvolvo plataformas SaaS nas áreas de educação, gestão empresarial, marketplaces e tecnologia financeira, com foco em arquitetura full stack, infraestrutura Linux, automação de deploy, isolamento de serviços e validação de desempenho. O código desses produtos permanece privado.
+[Acessar aplicação](https://human-space-atlas.vercel.app) · [Código-fonte](https://github.com/SamDevlab/human-space-atlas)
 
 ## Experiência profissional
 
@@ -90,4 +72,3 @@ Também desenvolvo plataformas SaaS nas áreas de educação, gestão empresaria
 - **Localização:** Salvador, Bahia, Brasil.
 - **Contato profissional:** [samusilvadev@gmail.com](mailto:samusilvadev@gmail.com).
 
-> Para avaliar meu trabalho full stack, sugiro começar por **eChat** e **Human Space Atlas**. Para engenharia de sistemas e pesquisa, explore **Openbrowser**, **S3-Benchmarks** e **Research OS**.
