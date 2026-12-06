@@ -1,21 +1,38 @@
 # Samuel de Araújo
 
-**Desenvolvimento de Software | React · Next.js · TypeScript | APIs e Qualidade**
+**Full Stack Software Developer | TypeScript · React · Next.js · Node.js · PostgreSQL · Supabase**
 
-Estudante de **Ciência da Computação na Estácio (UNESA)**, em Salvador (BA), e **estagiário de Suporte Técnico na In9Mídia**. Desenvolvo aplicações web, integrações e ferramentas de automação, com atenção a **interfaces utilizáveis, documentação, testes e solução de problemas reais**.
+Estudante de **Ciência da Computação na Estácio (UNESA)**, em Salvador (BA), e **estagiário de Suporte Técnico na In9Mídia**. Desenvolvo aplicações full stack, plataformas SaaS, APIs, integrações e ferramentas de automação, do frontend ao backend e à infraestrutura.
 
-Tenho interesse em oportunidades de **desenvolvimento front-end, full stack e engenharia de software**, em nível de estágio ou júnior.
+Também trabalho com testes automatizados, otimização de desempenho, segurança de software e publicação de aplicações em ambientes Linux e cloud. Tenho interesse em oportunidades de desenvolvimento full stack, backend e engenharia de software, em nível de estágio ou júnior.
 
-## Competências em destaque
+## Stack principal
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-181818?style=flat-square&logo=supabase&logoColor=3FCF8E)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+## Competências técnicas
 
 | Área | Tecnologias e práticas |
 | --- | --- |
-| **Front-end** | React, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Vite |
-| **Interfaces e dados** | Componentização, interfaces responsivas, React Router, consumo de APIs REST, estados de carregamento/erro e gerenciamento de dados assíncronos |
-| **Back-end** | Node.js, Express, Python, APIs REST, OAuth 2.0 |
-| **Dados** | SQL, PostgreSQL, SQLite, Supabase |
-| **Testes e colaboração** | Vitest, React Testing Library, Supertest, testes de integração, Git, GitHub e GitHub Actions |
-| **Processos** | Documentação técnica, investigação de incidentes, comunicação entre usuários e equipe, noções de Scrum e Kanban |
+| **Linguagens** | TypeScript, JavaScript (ES6+), Python, SQL, Bash / Shell |
+| **Frontend** | React, Next.js, Vite, Tailwind CSS, HTML5, CSS3, React Router, design systems, interfaces responsivas |
+| **Backend** | Node.js, Express, APIs REST, WebSockets, OAuth 2.0, Supabase Edge Functions |
+| **Banco de dados** | PostgreSQL, SQLite, Supabase self-hosted, migrações SQL, Row Level Security (RLS) |
+| **Infraestrutura e DevOps** | Docker, Docker Compose, Linux / Ubuntu Server, VPS, SSH, Cloudflare Workers, Vercel, Caddy |
+| **Testes e qualidade** | Vitest, React Testing Library, Supertest, testes unitários, de integração e E2E, benchmarks |
+| **Versionamento e automação** | Git, GitHub, GitHub Actions, CI/CD, documentação técnica |
+| **Arquitetura** | SaaS, sistemas multi-tenant, serviços isolados, autenticação, integrações |
+| **Pesquisa e desenvolvimento** | Compiladores, segurança de software, TLS, Envoy Proxy, blockchain, Solana e DeFi |
 
 ## Projetos públicos para conhecer meu trabalho
 
@@ -47,7 +64,7 @@ Também trabalho em áreas além do desenvolvimento web:
 - **[Transparência Municipal](https://github.com/SamDevlab/transparencia)** — coleta, normalização e rastreabilidade de dados públicos.
 - **[Molecule Generation Suite](https://github.com/SamDevlab/molecule-generation-suite)** — exploração de química computacional e machine learning.
 
-Desenvolvo ainda aplicações privadas com **Next.js, React, TypeScript, serviços e bancos de dados**. Os repositórios privados não são apresentados como código público demonstrável.
+Desenvolvo ainda aplicações privadas nas áreas de educação, gestão empresarial, marketplaces e tecnologia financeira, com React, Next.js, TypeScript, PostgreSQL e Supabase. Nessas iniciativas, também trabalho com infraestrutura Linux, automação de deploy, isolamento de serviços e validação de desempenho. Os repositórios privados não são apresentados como código público demonstrável.
 
 ## Experiência profissional
 
