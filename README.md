@@ -41,11 +41,6 @@ Também trabalho com testes automatizados, otimização de desempenho, seguranç
 
 Aplicação full stack com seleção de horários, agendamentos, validações, filtros e painel administrativo. O projeto inclui testes automatizados, tratamento de erros e conflitos de agendamento. É um **MVP de demonstração**; a tela administrativa não possui autenticação e não deve ser usada em produção sem as proteções necessárias.
 
-### [In9Project — integração Google Drive → RSS](https://github.com/SamDevlab/in9project)
-**React · TypeScript · Node.js · Express · Google APIs · Vitest**
-
-Aplicação com interface web, autenticação OAuth 2.0, seleção de pastas no Google Drive, processamento de arquivos e geração de feeds RSS/XML para mídia digital. Possui testes de frontend e backend. É um **MVP funcional**, com limitações documentadas para uso em produção.
-
 ### [Currículo Web — interface responsiva e impressão](https://github.com/SamDevlab/portfolio-resume)
 **HTML · CSS · JavaScript**
 
@@ -81,4 +76,4 @@ Desenvolvo ainda aplicações privadas nas áreas de educação, gestão empresa
 - **Localização:** Salvador, Bahia, Brasil.
 - **Contato profissional:** [samusilvadev@gmail.com](mailto:samusilvadev@gmail.com).
 
-> Para avaliar meu código, sugiro começar por **CliniAgenda** e **In9Project**. Ambos têm instruções de execução e testes nos respectivos READMEs.
+> Para avaliar meu código, sugiro começar por **CliniAgenda**, que possui instruções de execução e testes no README.
