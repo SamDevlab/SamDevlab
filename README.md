@@ -24,7 +24,7 @@ Também trabalho com testes automatizados, otimização de desempenho, seguranç
 
 | Área | Tecnologias e práticas |
 | --- | --- |
-| **Linguagens** | TypeScript, JavaScript (ES6+), Python, SQL, Bash / Shell |
+| **Linguagens** | TypeScript, JavaScript (ES6+), Python, C++, SQL, Bash / Shell |
 | **Frontend** | React, Next.js, Vite, Tailwind CSS, HTML5, CSS3, React Router, design systems, interfaces responsivas |
 | **Backend** | Node.js, Express, APIs REST, WebSockets, OAuth 2.0, Supabase Edge Functions |
 | **Banco de dados** | PostgreSQL, SQLite, Supabase self-hosted, migrações SQL, Row Level Security (RLS) |
@@ -34,32 +34,46 @@ Também trabalho com testes automatizados, otimização de desempenho, seguranç
 | **Arquitetura** | SaaS, sistemas multi-tenant, serviços isolados, autenticação, integrações |
 | **Pesquisa e desenvolvimento** | Compiladores, segurança de software, TLS, Envoy Proxy, blockchain, Solana e DeFi |
 
-## Projetos públicos para conhecer meu trabalho
+## Projetos em destaque — código público
 
-### [CliniAgenda — agendamento e gestão de consultas](https://github.com/SamDevlab/CliniAgenda---teste)
-**React · TypeScript · Vite · Tailwind CSS · Node.js · Express · SQLite**
+### [eChat — plataforma B2B de atendimento e CRM](https://github.com/SamDevlab/eChat)
+**TypeScript · Node.js · PostgreSQL · APIs REST · Vitest**
 
-Aplicação full stack com seleção de horários, agendamentos, validações, filtros e painel administrativo. O projeto inclui testes automatizados, tratamento de erros e conflitos de agendamento. É um **MVP de demonstração**; a tela administrativa não possui autenticação e não deve ser usada em produção sem as proteções necessárias.
+Fundação de uma plataforma omnichannel com workspaces, organizações, controle de acesso por perfil, pipeline de CRM e persistência em PostgreSQL. Inclui adapters para Chatwoot e WhatsApp Cloud API, webhooks, criptografia de credenciais de integração e testes de banco. Integrações externas exigem configuração e validação próprias.
 
-### [Currículo Web — interface responsiva e impressão](https://github.com/SamDevlab/portfolio-resume)
-**HTML · CSS · JavaScript**
+### [Openbrowser — navegador desktop open source](https://github.com/SamDevlab/Openbrowser)
+**C++ · Chromium Embedded Framework (CEF) · CI/CD · Windows**
 
-Página de currículo com tema claro/escuro, persistência da preferência visual e estilos específicos para impressão em PDF.
+Navegador experimental com arquitetura nativa, gerenciamento de abas e sessões, workspaces, personalização e separação entre o motor Chromium e as políticas do navegador. Possui [release pública para Windows x64](https://github.com/SamDevlab/Openbrowser/releases/tag/v0.3.0), empacotamento e smoke tests automatizados. Atualmente em pré-alpha, sem garantia de segurança para navegação sensível.
 
-### [Human Space Atlas — visualização interativa](https://github.com/SamDevlab/human-space-atlas)
-**Visualização 3D · CesiumJS · Web Workers · dados científicos**
+### [S3-Benchmarks — engenharia de compiladores e desempenho](https://github.com/SamDevlab/S3-Benchmarks)
+**Python · C · S3 · Testes diferenciais · Benchmarking**
 
-Exploração visual de dados e objetos orbitais, com foco em desempenho de interface e integração de fontes externas.
+Infraestrutura pública de validação para a linguagem experimental S3. Compara workloads com implementações de referência fixadas, verifica equivalência observável antes de medir desempenho e preserva a metodologia para reprodução independente. O compilador principal permanece privado.
 
-## Outros projetos de engenharia
+### [Research OS — infraestrutura de pesquisa computacional](https://github.com/SamDevlab/molecule-generation-suite)
+**Python · Machine Learning · Simulações · Proveniência de dados**
 
-Também trabalho em áreas além do desenvolvimento web:
+Sistema de execução científica reproduzível com contratos de evidência, rastreabilidade, manifests, registros auditáveis e mecanismos fail-closed. Separa cálculos determinísticos, simulações, previsões de ML e observações experimentais, sem atribuir validação científica indevida a resultados computacionais.
 
-- **[S3-Benchmarks](https://github.com/SamDevlab/S3-Benchmarks)** — testes de correção e benchmarks reproduzíveis para o projeto experimental de linguagem S3 (compilador principal privado).
-- **[Transparência Municipal](https://github.com/SamDevlab/transparencia)** — coleta, normalização e rastreabilidade de dados públicos.
-- **[Molecule Generation Suite](https://github.com/SamDevlab/molecule-generation-suite)** — exploração de química computacional e machine learning.
+### [Human Space Atlas — plataforma de inteligência orbital](https://github.com/SamDevlab/human-space-atlas)
+**React · TypeScript · CesiumJS · SGP4 · Web Workers · Vitest · Playwright**
 
-Desenvolvo ainda aplicações privadas nas áreas de educação, gestão empresarial, marketplaces e tecnologia financeira, com React, Next.js, TypeScript, PostgreSQL e Supabase. Nessas iniciativas, também trabalho com infraestrutura Linux, automação de deploy, isolamento de serviços e validação de desempenho. Os repositórios privados não são apresentados como código público demonstrável.
+Atlas espacial 3D com catálogo orbital, propagação SGP4 em Web Workers, buffers transferíveis, renderização em escala e integração com CelesTrak, NASA, NOAA e JPL Horizons. Distingue posições calculadas de observações reais. [Acessar aplicação](https://human-space-atlas.vercel.app).
+
+### [EduManager Pro — gestão acadêmica multi-instituição](https://github.com/SamDevlab/base)
+**React · TypeScript · Supabase · PostgreSQL · Edge Functions**
+
+Sistema de gestão acadêmica com autenticação, contexto institucional, papéis de acesso, matrículas, turmas e dashboards. Inclui documentação de auditoria de banco, reconciliação de migrations e preparação para homologação. Ainda requer validação de produção.
+
+### [Transparência Municipal — engenharia de dados públicos](https://github.com/SamDevlab/transparencia)
+**Python · SQLite · ETL · Proveniência · Dados abertos**
+
+Framework replicável de coleta, preservação e normalização de receitas, despesas, licitações e outros dados públicos. Utiliza evidências brutas, hashes, snapshots e rastreabilidade até a fonte oficial, com uma arquitetura separada por município. [Acessar aplicação](https://transparencia-red.vercel.app).
+
+## Produtos e sistemas privados
+
+Também desenvolvo plataformas SaaS nas áreas de educação, gestão empresarial, marketplaces e tecnologia financeira, com foco em arquitetura full stack, infraestrutura Linux, automação de deploy, isolamento de serviços e validação de desempenho. O código desses produtos permanece privado.
 
 ## Experiência profissional
 
@@ -76,4 +90,4 @@ Desenvolvo ainda aplicações privadas nas áreas de educação, gestão empresa
 - **Localização:** Salvador, Bahia, Brasil.
 - **Contato profissional:** [samusilvadev@gmail.com](mailto:samusilvadev@gmail.com).
 
-> Para avaliar meu código, sugiro começar por **CliniAgenda**, que possui instruções de execução e testes no README.
+> Para avaliar meu trabalho full stack, sugiro começar por **eChat** e **Human Space Atlas**. Para engenharia de sistemas e pesquisa, explore **Openbrowser**, **S3-Benchmarks** e **Research OS**.
